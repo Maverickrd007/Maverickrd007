@@ -14,7 +14,7 @@ Passionate about **AI, SaaS Products, System Design, and Open Source**
 
 ---
 
-## 💫 About Me
+##  About Me
 
 - 💻 Full Stack Developer | AI Engineer
 - 🎓 Computer Science Student
