@@ -1,15 +1,218 @@
-# 💫 About Me:
-I’m a second-year Computer Science student passionate about building practical software and learning new technologies. I enjoy working on full-stack development using tools like Java, React, Node.js, and MongoDB, and I like turning ideas into real-world projects. Currently, I’m focused on improving my problem-solving skills, exploring AI-based applications, and developing projects that create meaningful impact.
+<div align="center">
 
+#  Hey, I'm Raghav D
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=maverickrd007&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=maverickrd007&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maverickrd007&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🚀 Full Stack Developer | AI Engineer
+
+Building scalable web applications with **React, Next.js, Node.js, and MongoDB**
+
+Passionate about **AI, SaaS Products, System Design, and Open Source**
+
+<img src="https://komarev.com/ghpvc/?username=Maverickrd007&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=maverickrd007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 💻 Full Stack Developer | AI Engineer
+- 🎓 Computer Science Student
+- 🚀 Building modern web applications and AI-powered products
+- 🌱 Currently learning System Design, Cloud Technologies, and AI Engineering
+- 🏆 AI Safety Hackathon Participant
+- ⚡ Love turning ideas into real-world products
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,python" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 💻CodeLens
+
+CodeLens is an AI-powered platform that analyzes codebases to provide architecture insights, code understanding, and actionable recommendations.
+
+**Tech Stack**
+
+`React.js` • `TypeScript` • `Node.js` • `MongoDB` • `Express.js`• `AI APIs`
+
+### Highlights
+
+- AI-powered codebase analysis and Q&A.
+- AST-based code parsing for accurate code understanding.
+- Interactive architecture and dependency visualization.
+- Semantic code search across the entire repository.
+- Automatic generation of diagrams and project documentation.
+- Context-aware chatbot that answers questions about the codebase.
+
+
+---
+
+## 🎥Vimeo Video Helper(extension)
+
+An AI-powered Chrome extension that analyzes Vimeo videos and provides actionable feedback to improve presentation quality.
+
+**Tech Stack**
+
+`React.js` • `TypeScript` • `Tailwind CSS` • `Chrome Extensions API (Manifest V3)`
+
+### Highlights
+
+- AI-powered Vimeo video review assistant.
+- Analyzes video transcripts for content quality.
+- Detects filler words, repeated phrases, and awkward pauses.
+- Suggests improvements for clarity, engagement, and delivery.
+- One-click analysis directly within Vimeo.
+
+---
+
+## 🛡️ Multilingual Jailbreak Benchmark
+
+Research project evaluating jailbreak vulnerabilities across multiple languages and Large Language Models.
+
+**Tech Stack**
+
+`Python` • `GPT-4` • `LLM Evaluation` • `Data Analysis`
+
+### Highlights
+
+- Cross-language safety evaluation
+- Automated benchmarking
+- AI Safety research
+- Comparative model analysis
+
+---
+## 📊 AstraML
+
+An AI-powered machine learning copilot that automates data analysis, model building, and explainable insights from datasets.
+
+**Tech Stack**
+
+`Python` • `FastAPI` • `React.js` • `TypeScript` • `Pandas` • `Scikit-learn` • `SHAP`• `Data Analysis`
+
+### Highlights
+
+- AI-powered machine learning copilot for end-to-end data analysis.
+- Automated data preprocessing, visualization, and exploratory data analysis (EDA).
+- Trains and evaluates ML models with performance metrics.
+- Explainable AI (SHAP) to interpret feature importance and predictions.
+- Integrated AI chatbot for dataset queries, insights, and ML guidance.
+- Generates comprehensive PDF reports with charts and AI-generated summaries.
+
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Maverickrd007&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maverickrd007&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Maverickrd007&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maverickrd007&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/raghav-duggal-b7508b37a/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="https://leetcode.com/u/Raghav0067/">
+<img width="48" src="https://cdn.simpleicons.org/leetcode" />
+</a>
+
+<a href="https://www.instagram.com/raghavvvvd/">
+<img src="https://skillicons.dev/icons?i=instagram" />
+</a>
+</p>
+
+---
+
+# 🎯 Current Focus
+
+```yaml
+Frontend:
+  - React
+  - Next.js
+  - TypeScript
+  - Tailwind CSS
+
+Backend:
+  - Node.js
+  - Express.js
+  - REST APIs
+
+Database:
+  - MongoDB
+  - MySQL
+
+Learning:
+  - System Design
+  - Docker
+  - AWS
+  - AI Engineering
+```
+
+---
+
+<div align="center">
+
+### 💡 "Building products that solve real-world problems."
+
+</div>
