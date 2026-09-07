@@ -150,7 +150,7 @@ An AI-powered machine learning copilot that automates data analysis, model build
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Maverickrd007&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=RaghavD06&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -160,7 +160,7 @@ An AI-powered machine learning copilot that automates data analysis, model build
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maverickrd007&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RaghavD06&theme=tokyo-night&hide_border=true" />
 
 </div>
 
